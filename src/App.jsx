@@ -1,0 +1,27 @@
+import { Navbar } from './components/Navbar';
+import { Hero } from './components/Hero';
+import { About } from './components/About';
+import { Skills } from './components/Skills';
+import { Projects } from './components/Projects';
+import { Research } from './components/Research';
+import { Education } from './components/Education';
+import { Contact } from './components/Contact';
+
+export function App() {
+  return (
+    <>
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Skills />
+        <Projects />
+        <Research />
+        <Education />
+      </main>
+      <Contact />
+    </>
+  );
+}
+
+export default App;
